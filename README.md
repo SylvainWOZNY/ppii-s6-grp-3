@@ -1,3 +1,5 @@
+[En Construction] [English Version in Construction : README_ENGLISH.md]
+
 # Crossy Road — PPII S6
 
 Dans ce projet de cours, nous avons développé un jeu de type Crossy Road en C, avec SDL. C’est un travail de groupe.
