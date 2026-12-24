@@ -17,10 +17,6 @@ The game includes a menu, a turn-based text version, 2D and isometric SDL versio
 
 This image shows the visual idea of the reference game: a character crosses a multi-lane road, between cars and trucks.
 
-![Character sprite sheet](docs/sprite.png)
-
-This sheet shows the pixel-art character from the front, the back, and the side, across several walking frames.
-
 ![Handwritten menu](docs/menu.png)
 
 This menu shows PLAY, SETTINGS, SHOP, CREDITS, and QUITTER, with the message “BIEN À VOUS”.
