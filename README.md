@@ -17,10 +17,6 @@ Le jeu comprend un menu, une version textuelle au tour par tour, des versions SD
 
 Cette image montre le principe visuel du jeu de référence : un personnage traverse une route à plusieurs voies, entre des voitures et des camions.
 
-![Planche du personnage](docs/sprite.png)
-
-Cette planche montre le personnage pixel art de face, de dos et de profil, sur plusieurs frames de marche.
-
 ![Menu manuscrit](docs/menu.png)
 
 Ce menu affiche PLAY, SETTINGS, SHOP, CREDITS et QUITTER, avec le message « BIEN À VOUS ».
